@@ -1,4 +1,4 @@
-Privacy Policy 
+*Privacy Policy*
 
 Last Updated: June 2026
 
