@@ -1,6 +1,6 @@
 *Privacy Policy*
 
-Last Updated: June 2026
+**Last Updated: June 2026**
 
 Welcome to Memoria.
 
