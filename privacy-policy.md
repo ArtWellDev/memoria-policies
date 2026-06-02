@@ -1,54 +1,82 @@
-*Privacy Policy*
+# Privacy Policy
 
-**Last Updated: June 2026**
+**App Name:** Memoria
+**Last Updated:** June 2026
 
-Welcome to Memoria.
+---
 
-Memoria is an educational application designed to help students learn and understand academic concepts through interactive simulations, visualizations, and educational animations.
+## 1. Introduction
 
-Information We Collect 
+Memoria is an educational application that helps students learn mathematics and physics through interactive simulations, visualizations, and animations. This Privacy Policy explains what information the App may collect, how it is used, and the choices available to you.
 
-At this time, Memoria does not require user accounts and does not intentionally collect personally identifiable information such as names, email addresses, phone numbers, or physical addresses.
+By downloading or using Memoria, you acknowledge that you have read and understood this Privacy Policy.
 
-The application is designed to function without requiring users to create an account.
+---
 
-Analytics and Diagnostic Information 
+## 2. Information We Collect
 
-The application may collect anonymous technical information provided by platform services such as Google Play or device operating systems. This information may include:
+### 2.1 Personal Information
 
-Device type Operating system version Crash reports General performance diagnostics 
+Memoria does not require you to create a user account and does not intentionally collect personally identifiable information such as your name, email address, phone number, or physical address.
 
-This information is used solely to improve application stability and performance.
+### 2.2 Technical and Diagnostic Information
 
-Educational Content 
+The App may automatically collect limited anonymous technical data through platform services such as Google Play or your device's operating system. This may include:
 
-Memoria is intended as a learning aid. While every effort is made to provide accurate educational content, the application does not guarantee the completeness, accuracy, or suitability of any information for examination or academic purposes.
+- Device type and model
+- Operating system version
+- Crash reports
+- General performance and stability diagnostics
 
-Users should verify important information through their teachers, textbooks, or official educational resources.
+This information is collected solely to identify and fix technical issues and to improve the overall performance of the App. It is not linked to your identity.
 
-Third-Party Services 
+---
 
-The application may use services provided by Google Play, Android, Apple, GitHub, or other platform providers. These services may collect information according to their own privacy policies.
+## 3. How We Use Information
 
-Children's Privacy 
+Any technical information collected is used exclusively to:
 
-Memoria is designed for educational use by students. The application does not knowingly collect personal information from children.
+- Diagnose and resolve crashes or performance issues
+- Improve the stability and reliability of the App
 
-If you believe personal information has been submitted through the application, please contact us and appropriate action will be taken.
+We do not sell, rent, or share this information with third parties for marketing or advertising purposes.
 
-Data Storage 
+---
 
-At this time, Memoria does not maintain user accounts or store personal user information on dedicated servers.
+## 4. Third-Party Services
 
-Future versions may introduce additional features. If those features affect privacy practices, this policy will be updated accordingly.
+Memoria may operate within ecosystems provided by third-party platform providers, including but not limited to Google Play, Android, Apple, and GitHub. These services operate independently and may collect information in accordance with their own privacy policies. We encourage you to review the privacy policies of any third-party services you use.
 
-Changes to This Policy 
+---
 
-This Privacy Policy may be updated from time to time as the application evolves.
+## 5. Children's Privacy
 
-Users are encouraged to review this policy periodically.
+Memoria is designed for educational use by students of all ages, including children. The App does not knowingly collect personal information from any user, including children under the age of 13.
 
-Contact 
+If you believe that personal information has been inadvertently submitted through the App, please contact us using the details in Section 8 and we will take appropriate action promptly.
 
-For questions regarding this Privacy Policy, users may contact the developer through the application's feedback feature.
+---
 
+## 6. Data Storage
+
+Memoria does not operate its own servers and does not store personal user data remotely. Any technical diagnostic data collected is processed through the platform services described in Section 4.
+
+---
+
+## 7. Future Updates
+
+Memoria is an evolving application. Future updates may introduce new features such as user accounts, cloud storage, or enhanced analytics. If any such features are introduced and affect this Privacy Policy, the Policy will be updated and users will be notified through the App or the relevant app store listing.
+
+---
+
+## 8. Changes to This Policy
+
+This Privacy Policy may be updated periodically to reflect changes to the App or applicable laws. The "Last Updated" date at the top of this page indicates when the most recent changes were made. We encourage you to review this Policy from time to time.
+
+Continued use of the App after any changes are published constitutes your acceptance of the updated Policy.
+
+---
+
+## 9. Contact
+
+If you have any questions or concerns regarding this Privacy Policy, please contact the Developer through the feedback feature available within the App.
