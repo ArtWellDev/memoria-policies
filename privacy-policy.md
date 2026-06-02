@@ -1,6 +1,7 @@
 # Privacy Policy
 
 **App Name:** Memoria
+
 **Last Updated:** June 2026
 
 ---
